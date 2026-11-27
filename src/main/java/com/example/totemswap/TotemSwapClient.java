@@ -5,7 +5,7 @@ import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.world.entity.player.Inventory;
-import net.minecraft.world.inventory.ClickType;
+import net.minecraft.world.inventory.ContainerInput;
 import net.minecraft.world.item.Items;
 
 public class TotemSwapClient implements ClientModInitializer {
@@ -38,8 +38,8 @@ public class TotemSwapClient implements ClientModInitializer {
                 // Convert inventory index to container slot id
                 int slotId = i < 9 ? i + 36 : i;
                 // SWAP with button 40 = swap with offhand
-                mc.gameMode.handleInventoryMouseClick(
-                        player.inventoryMenu.containerId, slotId, 40, ClickType.SWAP, player);
+                mc.gameMode.handleContainerInput(
+                        player.inventoryMenu.containerId, slotId, 40, ContainerInput.SWAP, player);
                 return;
             }
         }
