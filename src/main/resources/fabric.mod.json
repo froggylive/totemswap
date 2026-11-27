@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "totemswap",
+  "version": "${version}",
+  "name": "Totem Swap",
+  "description": "Shift + right click puts a Totem of Undying in your left hand.",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.totemswap.TotemSwapClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
